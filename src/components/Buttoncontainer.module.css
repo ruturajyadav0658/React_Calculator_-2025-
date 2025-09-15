@@ -1,0 +1,14 @@
+.buttonContainer{
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+   background-color:aliceblue;
+}
+
+.button{
+  color: aliceblue;
+  width: 45px;
+  height: 45px;
+  margin: 3px;
+  background-color: black;
+}
